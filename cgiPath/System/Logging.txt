@@ -1,0 +1,4 @@
+cgi = /System/Logging
+name = 获取日志信息
+tag = 调试
+mode = get

@@ -1,0 +1,5 @@
+cgi = /Network/4GCardSelectCfg
+name = 获取卡选择配置
+tag = 4G
+tips = 0-无卡或没选择1-卡12-卡20-不切换1-自动切换
+mode = get/put

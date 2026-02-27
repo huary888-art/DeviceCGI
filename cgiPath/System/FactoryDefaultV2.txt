@@ -1,0 +1,4 @@
+cgi = /System/FactoryDefaultV2
+name = 恢复出厂V2
+tag = 命令
+mode = put

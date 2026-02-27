@@ -1,0 +1,4 @@
+cgi = AI/OffDutyQuery
+name = 离岗查询
+tag = 报警设置
+mode = get/put

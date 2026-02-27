@@ -1,0 +1,5 @@
+cgi = System/ChannelID/AudioAlarmConfigV1
+name = 音频报警配置
+tag = 报警设置
+tips = 通道从1开始
+mode = get/put

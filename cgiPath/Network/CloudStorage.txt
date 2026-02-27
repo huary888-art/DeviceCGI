@@ -1,0 +1,4 @@
+cgi = /Network/CloudStorage
+name = 云存储设备ID
+tag = 云存储
+mode = get/put

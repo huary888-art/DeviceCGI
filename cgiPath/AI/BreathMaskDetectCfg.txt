@@ -1,0 +1,4 @@
+cgi = AI/BreathMaskDetectCfg
+name = 口罩检测配置
+tag = 报警设置
+mode = get/put

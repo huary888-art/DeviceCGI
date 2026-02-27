@@ -1,0 +1,4 @@
+cgi = /Network/CloudStorage/BaseStatus
+name = 云存储运行状态
+tag = 云存储
+mode = get/put

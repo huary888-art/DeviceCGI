@@ -1,0 +1,4 @@
+cgi = /System/DeviceStatus/ChannelID
+name = 指定通道状态
+tag = 设备信息
+mode = get/put

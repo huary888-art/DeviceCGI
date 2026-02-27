@@ -1,0 +1,4 @@
+cgi = /System/CloudUpgradeDownloadStatus
+name = 云升级下载状态
+tag = 云升级
+mode = get

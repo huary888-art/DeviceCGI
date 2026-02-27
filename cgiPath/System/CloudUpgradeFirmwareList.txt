@@ -1,0 +1,4 @@
+cgi = /System/CloudUpgradeFirmwareList
+name = 云升级固件列表
+tag = 云升级
+mode = get

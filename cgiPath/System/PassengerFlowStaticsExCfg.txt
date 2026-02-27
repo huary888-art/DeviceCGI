@@ -1,0 +1,4 @@
+cgi = System/PassengerFlowStaticsExCfg
+name = 客流统计拓展配置
+tag = 报警设置
+mode = get/put

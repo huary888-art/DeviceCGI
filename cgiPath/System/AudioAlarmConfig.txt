@@ -1,0 +1,4 @@
+cgi = System/AudioAlarmConfig
+name = 声音报警配置
+tag = 报警设置
+mode = get/put

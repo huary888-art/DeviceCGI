@@ -1,0 +1,4 @@
+cgi = /System/CloudUpgradeResult
+name = 获取升级结果
+tag = 云升级
+mode = get

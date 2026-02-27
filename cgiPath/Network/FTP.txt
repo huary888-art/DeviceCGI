@@ -1,0 +1,4 @@
+cgi = /Network/FTP
+name = 获取FTP配置
+tag = 基础配置
+mode = get/put

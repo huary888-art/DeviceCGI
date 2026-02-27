@@ -1,0 +1,4 @@
+cgi = /System/CloudUpgradeServerInfo
+name = 设置云升级服务器
+tag = 云升级
+mode = put

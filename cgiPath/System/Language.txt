@@ -1,0 +1,4 @@
+cgi = /System/Language
+name = 系统语言
+tag = 设备信息
+mode = get/put

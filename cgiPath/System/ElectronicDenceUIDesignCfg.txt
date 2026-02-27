@@ -1,0 +1,4 @@
+cgi = System/ElectronicDenceUIDesignCfg
+name = 电子围栏
+tag = 报警设置
+mode = get/put

@@ -1,0 +1,4 @@
+cgi = /System/DeviceSleepControl
+name = 睡眠模式控制
+tag = 设备信息
+mode = get/put

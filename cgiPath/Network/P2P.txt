@@ -1,0 +1,5 @@
+cgi = Network/P2P
+name = P2P配置
+tag = 基础配置
+tips = 请不要频繁设置网络配置,建议时间间隔设置为3-5s
+mode = get/put

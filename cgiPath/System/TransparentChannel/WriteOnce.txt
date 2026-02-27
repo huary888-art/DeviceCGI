@@ -1,0 +1,4 @@
+cgi = /System/TransparentChannel/WriteOnce
+name = 向设备发送数据
+tag = 调试
+mode = put

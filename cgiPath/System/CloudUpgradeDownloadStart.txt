@@ -1,0 +1,4 @@
+cgi = /System/CloudUpgradeDownloadStart
+name = 云升级开始下载
+tag = 云升级
+mode = put

@@ -1,0 +1,4 @@
+cgi = /System/Users
+name = 获取用户信息
+tag = 调试
+mode = get

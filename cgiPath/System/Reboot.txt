@@ -1,0 +1,4 @@
+cgi = /System/Reboot
+name = 重启设备
+tag = 命令
+mode = put

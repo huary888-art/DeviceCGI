@@ -1,0 +1,4 @@
+cgi = AI/IntelligentTrack
+name = 智能跟踪
+tag = 报警设置
+mode = get/put

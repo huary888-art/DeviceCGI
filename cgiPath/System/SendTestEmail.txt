@@ -1,0 +1,4 @@
+cgi = /System/SendTestEmail
+name = 发送邮件测试
+tag = 测试
+mode = get/put

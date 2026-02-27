@@ -1,0 +1,4 @@
+cgi = /System/PTZCap
+name = PTZ能力
+tag = 设备信息
+mode = get

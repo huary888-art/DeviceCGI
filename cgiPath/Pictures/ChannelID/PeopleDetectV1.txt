@@ -1,0 +1,4 @@
+cgi = /Pictures/ChannelID/PeopleDetectV1
+name = 获取人物探测信息
+tag = 报警设置
+mode = get/put

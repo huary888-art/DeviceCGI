@@ -1,0 +1,4 @@
+cgi = /Network/Interfaces/3/4GCardInfo
+name = 获取3/4G卡信息
+tag = 基础配置
+mode = get/put

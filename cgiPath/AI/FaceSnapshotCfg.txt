@@ -1,0 +1,4 @@
+cgi = AI/FaceSnapshotCfg
+name = 人脸抓拍配置
+tag = 报警设置
+mode = get/put

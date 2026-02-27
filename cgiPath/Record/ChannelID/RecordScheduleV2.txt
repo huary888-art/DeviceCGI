@@ -1,0 +1,4 @@
+cgi = Record/ChannelID/RecordScheduleV2
+name = 录像时间
+tag = 时间设置
+mode = get/put

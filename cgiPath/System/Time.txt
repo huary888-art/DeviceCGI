@@ -1,0 +1,4 @@
+cgi = System/Time
+name = 设备时间
+tag = 设备信息
+mode = get/put

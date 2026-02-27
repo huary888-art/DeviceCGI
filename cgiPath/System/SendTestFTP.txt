@@ -1,0 +1,4 @@
+cgi = /System/SendTestFTP
+name = 发送FTP测试
+tag = 测试
+mode = get/put

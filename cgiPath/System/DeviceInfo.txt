@@ -1,0 +1,5 @@
+cgi = /System/DeviceInfo
+name = 设备信息
+tag = 设备信息
+tips = 可以设置<DeviceName>和<ActiveCode>。不设置其他
+mode = get/put

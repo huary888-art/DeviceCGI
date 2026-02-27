@@ -1,0 +1,4 @@
+cgi = System/CrossBorderDetectCfgEx
+name = 越界侦测拓展配置
+tag = 报警设置
+mode = get/put

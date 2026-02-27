@@ -1,0 +1,4 @@
+cgi = /System/DeviceStatus
+name = 所有通道状态
+tag = 设备信息
+mode = get

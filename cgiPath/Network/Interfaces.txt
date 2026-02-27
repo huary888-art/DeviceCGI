@@ -1,0 +1,4 @@
+cgi = /Network/Interfaces
+name = 网卡配置信息
+tag = 基础配置
+mode = get/put

@@ -1,0 +1,4 @@
+cgi = /System/LightCap
+name = 灯板能力
+tag = 设备信息
+mode = get

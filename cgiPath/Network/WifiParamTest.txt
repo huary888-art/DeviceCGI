@@ -1,0 +1,4 @@
+cgi = /Network/WifiParamTest
+name = Wifi测试
+tag = 测试
+mode = get/put

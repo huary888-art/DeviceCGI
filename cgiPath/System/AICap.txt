@@ -1,0 +1,4 @@
+cgi = /System/AICap
+name = AI能力
+tag = 设备信息
+mode = get/put

@@ -1,0 +1,4 @@
+cgi = /System/CloudUpgradeStartUpgrade
+name = 云升级开始升级
+tag = 云升级
+mode = put

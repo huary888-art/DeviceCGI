@@ -1,0 +1,4 @@
+cgi = System/CrossBorderDetectUIDesignInfo
+name = 越界侦测信息
+tag = 报警设置
+mode = get/put

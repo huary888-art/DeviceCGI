@@ -1,0 +1,4 @@
+cgi = /System/DeviceConfigFile
+name = 获取设备配置文件
+tag = 基础配置
+mode = get/put

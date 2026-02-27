@@ -1,0 +1,4 @@
+cgi = System/PowerConfig
+name = 电源配置
+tag = 设备信息
+mode = get/put

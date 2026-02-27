@@ -1,0 +1,5 @@
+cgi = /Network/4GCardCfgList
+name = 卡配置
+tag = 4G
+tips = type:0内置卡1外置卡status:0没有卡1有卡
+mode = get/put

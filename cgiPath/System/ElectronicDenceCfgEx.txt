@@ -1,0 +1,4 @@
+cgi = System/ElectronicDenceCfgEx
+name = 电子围栏拓展配置
+tag = 报警设置
+mode = get/put

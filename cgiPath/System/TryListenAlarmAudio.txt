@@ -1,0 +1,4 @@
+cgi = /System/TryListenAlarmAudio
+name = 试听报警音频
+tag = 测试
+mode = get/put

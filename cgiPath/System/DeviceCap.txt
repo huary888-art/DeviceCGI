@@ -1,0 +1,4 @@
+cgi = /System/DeviceCap
+name = 获取设备能力
+tag = 设备信息
+mode = get

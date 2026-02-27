@@ -1,0 +1,4 @@
+cgi = Network/Email
+name = Email
+tag = 基础配置
+mode = get/put

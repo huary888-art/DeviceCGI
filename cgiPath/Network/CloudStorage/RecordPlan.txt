@@ -1,0 +1,4 @@
+cgi = Network/CloudStorage/RecordPlan
+name = 云存储录像时间
+tag = 云存储
+mode = get/put

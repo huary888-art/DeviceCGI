@@ -1,0 +1,5 @@
+cgi = /System/DeviceBindConfig
+name = 设备绑定配置
+tag = 设备信息
+tips = SCodeValid此字段在Put的时候不要填写
+mode = get/put
